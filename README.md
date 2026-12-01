@@ -1,6 +1,6 @@
 # IT Labs Portfolio
 
-A practical portfolio documenting hands-on work in networking, Windows administration, system diagnostics, and cybersecurity fundamentals.
+A practical portfolio documenting hands-on work in networking, Windows and Linux administration, system diagnostics, and cybersecurity fundamentals.
 
 The purpose of this repository is to turn theoretical knowledge into repeatable laboratory exercises supported by technical documentation, command outputs, packet captures, and evidence-based conclusions.
 
@@ -18,6 +18,10 @@ The purpose of this repository is to turn theoretical knowledge into repeatable 
 8. [Network Device, Bridge, and Packet Path Analysis](networking/08-network-device-and-bridge-analysis/)
 9. [IPv4, IPv6, Routing, and NAT Analysis](networking/09-ipv4-ipv6-routing-and-nat-analysis/)
 10. [WAN Quality, Impairment, and Resilience](networking/10-wan-quality-and-resilience/)
+
+### Linux
+
+1. [Linux Fundamentals](linux/01-linux-fundamentals/)
 
 More modules will be added as the portfolio develops.
 
@@ -41,6 +45,7 @@ Individual modules may include:
 - Windows Server 2025 with Active Directory Domain Services, DNS, and DHCP
 - Windows 11 domain client
 - Debian Linux containers
+- Kali Linux virtual machine
 - Windows PowerShell
 - Wireshark
 - Git and GitHub
@@ -60,6 +65,7 @@ Individual modules may include:
 - Latency, jitter, and packet-loss measurement
 - Dual-WAN failover and rollback design
 - Linux DHCP, DNS, routing, and connectivity validation
+- Linux boot analysis, account permissions, and systemd diagnostics
 - TCP connection establishment and five-tuple analysis
 - Windows TCP and UDP endpoint inventory
 - Port-to-process and service mapping
