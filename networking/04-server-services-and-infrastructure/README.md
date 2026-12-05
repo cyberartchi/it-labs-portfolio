@@ -67,6 +67,8 @@ Structured results are also recorded in [service-validation.csv](data/service-va
 
 The [Windows command-line follow-up](notes/windows-network-command-line.md) traces DNS and TCP connectivity through to a SYSVOL directory listing.
 
+The [SMB permissions follow-up](notes/smb-share-permissions.md) compares local writes with read-only access to the same file through a Windows share.
+
 ## Findings
 
 - `PC01` used the internal DNS server at `10.10.10.10` rather than a public resolver.
