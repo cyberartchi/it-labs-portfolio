@@ -65,6 +65,8 @@ The tests were interpreted together. A successful TCP connection proves port rea
 
 Structured results are also recorded in [service-validation.csv](data/service-validation.csv).
 
+The [Windows command-line follow-up](notes/windows-network-command-line.md) traces DNS and TCP connectivity through to a SYSVOL directory listing.
+
 ## Findings
 
 - `PC01` used the internal DNS server at `10.10.10.10` rather than a public resolver.
